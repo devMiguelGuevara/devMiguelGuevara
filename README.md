@@ -161,6 +161,51 @@ Durante 15+ años lideré desarrollos para el sector público, la educación y l
 
 ---
 
+## 🕹️ After hours / Por gusto
+
+Lo de arriba es mi trabajo. Esto es lo que programo **por gusto**, sin cliente ni fecha de entrega: un juego, un reproductor de música, una cámara que ve infrarrojo. El código está publicado para quien quiera mirarlo.
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/devMiguelGuevara/migueru-land"><img src="https://raw.githubusercontent.com/devMiguelGuevara/migueru-land/main/docs/escenario_hielo.png" width="100%" alt="Migueru Land: escenario de hielo con el personaje, bloques de piedra y una compuerta" /></a>
+      <br/><b><a href="https://github.com/devMiguelGuevara/migueru-land">🎮 Migueru Land</a> - 2026</b><br/>
+      <em>Videojuego isométrico</em><br/>
+      <img src="https://skillicons.dev/icons?i=godot&theme=light" alt="Godot" />
+      <br/><small>Nueve escenarios con puentes y compuertas por abrir, hielo que no te deja frenar y viento que arrastra bloques. Trae su propio validador: recorre cada mapa con las reglas reales del juego y comprueba que tiene solución</small>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://github.com/devMiguelGuevara/IA-buscadorSpotify"><img src="assets/miguewamp.png" width="100%" alt="MigueWamp: reproductor con estilo Winamp clásico y ecualizador" /></a>
+      <br/><b><a href="https://github.com/devMiguelGuevara/IA-buscadorSpotify">🎧 MigueWamp</a> - 2026</b><br/>
+      <em>Reproductor de música de escritorio</em><br/>
+      <img src="https://skillicons.dev/icons?i=python,fastapi,vue,vite&theme=light" alt="Python, FastAPI, Vue, Vite" />
+      <br/><small>Con el estilo del Winamp clásico: ecualizador, fundido entre canciones, letras a pantalla completa y tres skins. Una tiene forma de cabeza, con la ventana recortada a su silueta</small>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <b><a href="https://github.com/devMiguelGuevara/CamaraFullEspectro">📷 Cámara Full Espectro</a> - 2026</b><br/>
+      <em>Visor de infrarrojo en vivo</em><br/>
+      <img src="https://skillicons.dev/icons?i=python,opencv&theme=light" alt="Python, OpenCV" />
+      <br/><small>Una webcam sin filtro infrarrojo convertida en visor de lo que el ojo no ve: 12 modos para mirar vegetación, venas o el LED de un control remoto. Windows ya no tiene driver oficial para esa cámara, así que incluye scripts que le hablan al chip por USB</small>
+    </td>
+    <td align="center" valign="top">
+      <b><a href="https://github.com/devMiguelGuevara/PaginaBuscador-Crawler">🕷️ PaginaBuscador Crawler</a> - 2026</b><br/>
+      <em>Analizador de sitios web</em><br/>
+      <img src="https://skillicons.dev/icons?i=python,fastapi&theme=light" alt="Python, FastAPI" />
+      <br/><small>Le das una URL y entrega el informe del sitio: tecnologías, SEO, seguridad, diseño y formularios. Reconoce 192 tecnologías y tiene 61 pruebas automáticas</small>
+    </td>
+  </tr>
+</table>
+
+**Y otros más pequeños:**
+
+- 🖐️ [CamaraProcesamiento](https://github.com/devMiguelGuevara/CamaraProcesamiento): prototipo para manejar el computador con gestos. Ya reconoce parpadeos y toques entre dedos desde la webcam.
+- 🖼️ [ClasificadorImagenes](https://github.com/devMiguelGuevara/ClasificadorImagenes): ordena lotes de fotos deslizando. Derecha acepta, izquierda rechaza.
+- ⌨️ [MyPaletaVirtual](https://github.com/devMiguelGuevara/MyPaletaVirtual): barra flotante con los símbolos difíciles de teclear. Un clic y quedan copiados.
+
+---
+
 ## 🤝 Key Achievements / Highlights
 
 ✅ **Tech Lead** on 3 critical institutional systems (2023-2025)  
