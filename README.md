@@ -238,7 +238,7 @@ Lo de arriba es mi trabajo. Esto es lo que programo **por gusto**, sin cliente n
 
 <!-- Las cuatro tarjetas miden 467×195: al mismo ancho (49 %) quedan con la misma altura -->
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=devMiguelGuevara&show_icons=true&count_private=true&include_all_commits=true&bg_color=f4f2ed&title_color=ff5b22&text_color=151513&icon_color=2e46f0&ring_color=ff5b22&border_color=c9b8ff&border_radius=12&card_width=467&hide_rank=true&locale=es" alt="GitHub Stats" />
+  <img width="49%" src="assets/github.svg" alt="GitHub en cifras: 10+ repos públicos, 110+ contribuciones en 2026, 8 años en GitHub; Python 60 %, Vue 14 %, GDScript 12 %" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=devMiguelGuevara&background=F4F2ED&border=C9B8FF&stroke=C9B8FF&ring=FF5B22&fire=FF5B22&currStreakNum=151513&sideNums=151513&currStreakLabel=2E46F0&sideLabels=151513&dates=6F6D66&border_radius=12&card_width=467&card_height=195&locale=es" alt="GitHub Streak Stats" />
 </p>
 <p align="center">

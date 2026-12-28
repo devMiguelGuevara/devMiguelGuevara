@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-labelledby="t d">
+  <title id="t">GitHub en cifras</title>
+  <desc id="d">A diciembre de 2026: 10+ repositorios públicos propios, 110+ contribuciones en 2026 y 8 años en GitHub. Lenguajes en los repositorios públicos: Python 60 %, Vue 14 %, GDScript 12 %, otros 14 %</desc>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ff5b22; }
+    .note { font: 400 11.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #6f6d66; }
+    .num { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #151513; letter-spacing: -0.5px; }
+    .label { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #45443f; }
+  </style>
+  <rect x="0.5" y="0.5" width="466" height="194" rx="12" fill="#f4f2ed" stroke="#c9b8ff"/>
+  <text x="25" y="35" class="title">GitHub en cifras</text>
+  <text x="442" y="35" class="note" text-anchor="end">a diciembre de 2026</text>
+
+  <!-- Cifras -->
+  <rect x="25" y="58" width="4" height="40" rx="2" fill="#2e46f0"/>
+  <text x="38" y="82" class="num">10+</text>
+  <text x="38" y="98" class="label">repos públicos</text>
+
+  <rect x="155" y="58" width="4" height="40" rx="2" fill="#ff5b22"/>
+  <text x="168" y="82" class="num">110+</text>
+  <text x="168" y="98" class="label">contribuciones en 2026</text>
+
+  <rect x="335" y="58" width="4" height="40" rx="2" fill="#d7f25c"/>
+  <text x="348" y="82" class="num">8</text>
+  <text x="348" y="98" class="label">años en GitHub</text>
+
+  <!-- Lenguajes de los repos públicos: 417 px = 100 % -->
+  <text x="25" y="129" class="note">Lenguajes en mis repos públicos</text>
+  <clipPath id="b"><rect x="25" y="138" width="417" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#b)">
+    <rect x="25" y="138" width="250.2" height="10" fill="#2e46f0"/>
+    <rect x="275.2" y="138" width="58.4" height="10" fill="#ff5b22"/>
+    <rect x="333.6" y="138" width="50" height="10" fill="#c9b8ff"/>
+    <rect x="383.6" y="138" width="58.4" height="10" fill="#ffd23f"/>
+  </g>
+  <circle cx="30" cy="168" r="5" fill="#2e46f0"/><text x="41" y="172" class="label">Python 60 %</text>
+  <circle cx="141" cy="168" r="5" fill="#ff5b22"/><text x="152" y="172" class="label">Vue 14 %</text>
+  <circle cx="236" cy="168" r="5" fill="#c9b8ff"/><text x="247" y="172" class="label">GDScript 12 %</text>
+  <circle cx="358" cy="168" r="5" fill="#ffd23f"/><text x="369" y="172" class="label">Otros 14 %</text>
+</svg>
