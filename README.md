@@ -163,7 +163,7 @@ Durante 15+ años lideré desarrollos para el sector público, la educación y l
 
 ## 🕹️ After hours / Por gusto
 
-Lo de arriba es mi trabajo. Esto es lo que programo **por gusto**, sin cliente ni fecha de entrega: un juego, un reproductor de música, una cámara que ve infrarrojo. El código está publicado para quien quiera mirarlo.
+Lo de arriba es mi trabajo. Esto es lo que programo **por gusto**, sin cliente ni fecha de entrega: un juego, un reproductor de música, las caras de un reloj, una cámara que ve infrarrojo. El código está publicado para quien quiera mirarlo.
 
 <table align="center">
   <tr>
@@ -180,6 +180,19 @@ Lo de arriba es mi trabajo. Esto es lo que programo **por gusto**, sin cliente n
       <em>Reproductor de música de escritorio</em><br/>
       <img src="https://skillicons.dev/icons?i=python,fastapi,vue,vite&theme=light" alt="Python, FastAPI, Vue, Vite" />
       <br/><small>Con el estilo del Winamp clásico: ecualizador, fundido entre canciones, letras a pantalla completa y tres skins. Una tiene forma de cabeza, con la ventana recortada a su silueta</small>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/devMiguelGuevara/huawei-watch-gt2-watchfaces"><img src="https://raw.githubusercontent.com/devMiguelGuevara/huawei-watch-gt2-watchfaces/main/caras/vistas/AstroV15.gif" width="26%" alt="Cara Astro V15: la Tierra, un diamante y un tourbillon girando sobre una cruz de oro" /></a>
+      &nbsp;&nbsp;
+      <a href="https://github.com/devMiguelGuevara/huawei-watch-gt2-watchfaces"><img src="https://raw.githubusercontent.com/devMiguelGuevara/huawei-watch-gt2-watchfaces/main/caras/vistas/PlanetarioV2.gif" width="26%" alt="Cara Planetario V2: el Sol rodeado por los meses y los días" /></a>
+      &nbsp;&nbsp;
+      <a href="https://github.com/devMiguelGuevara/huawei-watch-gt2-watchfaces"><img src="https://raw.githubusercontent.com/devMiguelGuevara/huawei-watch-gt2-watchfaces/main/caras/vistas/TableroV5.gif" width="26%" alt="Cara Tablero V5: la hora escondida entre decenas de números" /></a>
+      <br/><b><a href="https://github.com/devMiguelGuevara/huawei-watch-gt2-watchfaces">⌚ Caras para el Huawei Watch GT 2</a> - 2026</b><br/>
+      <em>Watchfaces animadas</em><br/>
+      <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python" />
+      <br/><small>Siete caras listas para descargar: una hace girar la Tierra y un tourbillon, otra muestra la fase real de la Luna y otra esconde la hora entre decenas de números. Para crearlas estudié por dentro el formato de archivo del reloj, y dejé el código y un manual para que hagas la tuya</small>
     </td>
   </tr>
   <tr>
